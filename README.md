@@ -12,3 +12,10 @@ globalpay-bt/
 ├── frontend/    # NestJS-based merchant dashboard
 ├── docs/        # Architecture, API, test, handover docs
 └── README.md
+```
+## To run both frontend an backend 
+# cd frontend
+# npm run dev
+# cd ..
+# cd backend
+# npm run start:dev
