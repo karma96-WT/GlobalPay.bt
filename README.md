@@ -22,3 +22,7 @@ cd ..
 cd backend
 npm run start:dev
 ```
+# Link that is deployed in vercel
+```
+https://global-pay-bt.vercel.app/
+```
